@@ -1,0 +1,14 @@
+version: 0.1.0
+files:
+  - url: https://github.com/ParceHD/tessen-web/releases/download/nexo-v0.1.0/Nexo-Setup-0.1.0.exe
+    sha512: JbKRn2SdwkxlzsMXk8eBs9aQGpvpzJ4Sw5NCzN8wJzzU4q9F6tcjyVPVIFm15Qq9PWCLyrV8LAfnOBNxUHKFAA==
+    size: 121587935
+path: https://github.com/ParceHD/tessen-web/releases/download/nexo-v0.1.0/Nexo-Setup-0.1.0.exe
+sha512: JbKRn2SdwkxlzsMXk8eBs9aQGpvpzJ4Sw5NCzN8wJzzU4q9F6tcjyVPVIFm15Qq9PWCLyrV8LAfnOBNxUHKFAA==
+releaseDate: '2026-12-08T19:41:09.903Z'
+nexoSignature: KeewgGpsr7CfFqAIwbgLuei+JPCCY2ICuSxJ627WA+38gHuUKk4WyFqpXb5+CR+ajZBqhiTXOM/VXT5EAOdpDg==
+releaseNotes: |-
+  Primera versión preliminar de Nexo (modo de pruebas).
+  - Perfiles empresariales separados y asistente de bienvenida.
+  - Clientes y expedientes con condiciones comerciales, proyectos, notas e historial.
+  - Explorador de documentos con plantillas de carpetas, vista previa, papelera y recordatorios.

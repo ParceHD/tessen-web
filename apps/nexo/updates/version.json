@@ -1,0 +1,9 @@
+{
+  "version": "0.1.0",
+  "date": "2026-12-08",
+  "file": "Nexo-Setup-0.1.0.exe",
+  "sizeMB": 116,
+  "sha512": "JbKRn2SdwkxlzsMXk8eBs9aQGpvpzJ4Sw5NCzN8wJzzU4q9F6tcjyVPVIFm15Qq9PWCLyrV8LAfnOBNxUHKFAA==",
+  "url": "https://github.com/ParceHD/tessen-web/releases/download/nexo-v0.1.0/Nexo-Setup-0.1.0.exe",
+  "notes": "Primera versión preliminar de Nexo (modo de pruebas).\n- Perfiles empresariales separados y asistente de bienvenida.\n- Clientes y expedientes con condiciones comerciales, proyectos, notas e historial.\n- Explorador de documentos con plantillas de carpetas, vista previa, papelera y recordatorios."
+}
