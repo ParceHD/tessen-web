@@ -2,31 +2,22 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8" />
-<!-- Etiqueta de Google (Analytics). Modo de consentimiento: sin cookies de analítica hasta que se aceptan en el aviso. -->
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  var tessenConsent = null;
-  try { tessenConsent = localStorage.getItem('tessen_cookie_consent'); } catch (e) {}
-  gtag('consent', 'default', {
-    analytics_storage: tessenConsent === 'accepted' ? 'granted' : 'denied',
-    ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
-  });
-</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-J443FP3D2H"></script>
-<script>
-  gtag('js', new Date());
-  gtag('config', 'G-J443FP3D2H');
-</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://api.web3forms.com; form-action 'self'; base-uri 'self'; object-src 'none'" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<!-- Analytics: assets/tessen/web.js lo carga solo con consentimiento -->
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Aviso legal — TESSEN</title>
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Aviso legal — TESSEN" />
+<meta property="og:description" content="Aviso legal de TESSEN: datos identificativos, condiciones de uso de la web, propiedad intelectual y legislación aplicable." />
+<meta property="og:image" content="https://tessenconsulting.com/assets/tessen/og-tessen.png" />
+<meta property="og:url" content="https://tessenconsulting.com/aviso-legal.html" />
 <meta name="description" content="Aviso legal de TESSEN: datos identificativos, condiciones de uso de la web, propiedad intelectual y legislación aplicable." />
 <link rel="canonical" href="https://tessenconsulting.com/aviso-legal.html" />
-<link rel="icon" type="image/png" href="https://tessenconsulting.com/assets/tessen/logo-icon.png" />
-<link rel="apple-touch-icon" href="https://tessenconsulting.com/assets/tessen/logo-icon.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="icon" type="image/png" href="/assets/tessen/logo-icon.png" />
+<link rel="apple-touch-icon" href="/assets/tessen/logo-icon.png" />
+<link rel="preload" href="assets/tessen/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/tessen/fuentes.css" />
 <style>
   :root {
     --lime: #c6ff00;
@@ -76,7 +67,7 @@
     background: rgba(11,11,13,0.7); backdrop-filter: blur(14px); border-bottom: 1px solid var(--border);
   }
   nav { max-width: 1140px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; }
-  .nav-links { display: flex; gap: 36px; }
+  .nav-links { display: flex; gap: 26px; }
   .nav-links a { font-size: 0.85rem; font-weight: 500; letter-spacing: 0.03em; color: var(--gray-light); opacity: 0.85; transition: opacity 0.2s, color 0.2s; }
   .nav-links a:hover { opacity: 1; color: var(--lime); }
 
@@ -91,18 +82,19 @@
   .btn-ghost:hover { border-color: var(--lime); color: var(--lime); }
 
   .nav-cta { display: none; }
-  @media (min-width: 860px) { .nav-cta { display: inline-flex; } }
+  @media (min-width: 1000px) { .nav-cta { display: inline-flex; } }
   .nav-cta-mobile { display: none; }
   .burger { display: flex; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; }
   .burger span { width: 22px; height: 2px; background: var(--white); display: block; }
-  @media (min-width: 860px) { .burger { display: none; } .nav-links { display: flex; } }
-  @media (max-width: 859px) {
+  @media (min-width: 1000px) { .burger { display: none; } .nav-links { display: flex; } }
+  @media (max-width: 999px) {
     .nav-links {
       position: fixed; top: 68px; left: 0; right: 0; background: var(--black-alt); border-bottom: 1px solid var(--border);
-      flex-direction: column; gap: 0; max-height: 0; overflow: hidden; transition: max-height 0.35s ease;
+      flex-direction: column; gap: 0; max-height: 0; overflow: hidden; visibility: hidden; transition: max-height 0.35s ease;
     }
-    .nav-links.open { max-height: 400px; }
-    .nav-links a { padding: 18px 24px; border-bottom: 1px solid var(--border); width: 100%; }
+    .nav-links.open { max-height: 80vh; overflow-y: auto; visibility: visible; }
+    .nav-links a:not(.btn) { display: block; padding: 16px 24px; border-bottom: 1px solid var(--border); }
+    .nav-links a.btn { color: var(--black); opacity: 1; justify-content: center; width: 100%; }
     .nav-links .nav-cta-mobile { display: block; padding: 18px 24px; }
   }
 
@@ -155,9 +147,9 @@
   .footer-nav { display: flex; gap: 28px; flex-wrap: wrap; justify-content: center; }
   .footer-nav a { font-size: 0.85rem; color: var(--gray-light); opacity: 0.7; }
   .footer-nav a:hover { color: var(--lime); opacity: 1; }
-  .footer-copy { font-size: 0.8rem; color: var(--gray); }
+  .footer-copy { font-size: 0.8rem; color: #a3a6a3; }
   .footer-legal { max-width: 1140px; margin: 28px auto 0; display: flex; gap: 22px; flex-wrap: wrap; justify-content: center; }
-  .footer-legal a { font-size: 0.78rem; color: var(--gray); }
+  .footer-legal a { font-size: 0.82rem; color: #a3a6a3; }
   .footer-legal a:hover { color: var(--lime); }
 
   /* ---------- Cookie banner ---------- */
@@ -194,21 +186,23 @@
   .cookie-banner p a { color: var(--lime); text-decoration: underline; text-underline-offset: 3px; }
   .cookie-actions { display: flex; gap: 12px; flex-shrink: 0; }
   .cookie-actions .btn { padding: 11px 22px; font-size: 0.82rem; }
+  button { font-family: inherit; }
 </style>
 </head>
 <body>
 
 <header>
   <nav>
-    <a href="index.html" class="logo-lockup">
-      <div class="logo-mark"><img src="assets/tessen/logo-icon.png" alt="TESSEN" /></div>
+    <a href="index.html" class="logo-lockup" aria-label="TESSEN, inicio">
+      <div class="logo-mark"><img src="assets/tessen/logo-icon.png" alt="" width="42" height="42" /></div>
       <div class="logo-word">TESSEN</div>
     </a>
     <ul class="nav-links" id="navLinks">
+      <li><a href="web-tessen-paginas-web.html">Web nueva</a></li>
+      <li><a href="renovar-pagina-web.html">Renovar web</a></li>
       <li><a href="index.html#about">Quiénes somos</a></li>
-      <li><a href="index.html#metodo">Principios</a></li>
       <li><a href="index.html#servicios">Servicios</a></li>
-      <li><a href="index.html#apps">Apps</a></li>
+      <li><a href="index.html#preguntas">Preguntas</a></li>
       <li><a href="index.html#contacto">Contacto</a></li>
       <li class="nav-cta-mobile"><a href="index.html#contacto" class="btn btn-primary">Hablemos</a></li>
     </ul>
@@ -234,7 +228,7 @@
     </dl>
 
     <h2><span class="num">02</span>Objeto</h2>
-    <p>Este sitio web presenta los servicios de TESSEN: creación de páginas web para negocios, automatizaciones, consultoría de inteligencia artificial, el Método TESSEN y las aplicaciones propias de TESSEN (como FOKUS). Desde él se puede contactar con TESSEN y solicitar presupuesto.</p>
+    <p>Este sitio web presenta los servicios de TESSEN: creación de páginas web para negocios, automatizaciones, consultoría de inteligencia artificial y el Método TESSEN. Desde él se puede contactar con TESSEN y solicitar presupuesto.</p>
 
     <h2><span class="num">03</span>Condiciones de uso</h2>
     <p>El acceso a la web es libre y gratuito, y su uso atribuye la condición de usuario. El usuario se compromete a utilizar la web y sus contenidos de forma lícita, de acuerdo con la ley, la buena fe y este aviso legal, y a no emplearlos para actividades ilícitas o que puedan dañar a TESSEN o a terceros.</p>
@@ -263,14 +257,14 @@
 <footer>
   <div class="footer-inner">
     <div class="logo-lockup">
-      <div class="logo-mark" style="width:32px;height:32px;"><img src="assets/tessen/logo-icon.png" alt="TESSEN" /></div>
+      <div class="logo-mark" style="width:32px;height:32px;"><img src="assets/tessen/logo-icon.png" alt="" width="42" height="42" /></div>
       <div class="logo-word">TESSEN</div>
     </div>
     <ul class="footer-nav">
-      <li><a href="index.html#about">Quiénes somos</a></li>
-      <li><a href="index.html#metodo">Principios</a></li>
-      <li><a href="index.html#servicios">Servicios</a></li>
-      <li><a href="index.html#apps">Apps</a></li>
+      <li><a href="web-tessen-paginas-web.html">Web nueva</a></li>
+      <li><a href="renovar-pagina-web.html">Renovar web</a></li>
+      <li><a href="cuanto-cuesta-pagina-web-barcelona.html">Precios en Barcelona</a></li>
+      <li><a href="index.html#servicios">Otros servicios</a></li>
       <li><a href="index.html#contacto">Contacto</a></li>
     </ul>
     <div class="footer-copy">© 2026 TESSEN</div>
@@ -292,50 +286,6 @@
   </div>
 </div>
 
-<script>
-  const burger = document.getElementById('burger');
-  const navLinks = document.getElementById('navLinks');
-  burger.addEventListener('click', () => burger.setAttribute('aria-expanded', navLinks.classList.toggle('open')));
-  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { navLinks.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); }));
-
-  const cookieBanner = document.getElementById('cookieBanner');
-  const readConsent = () => { try { return localStorage.getItem('tessen_cookie_consent'); } catch (e) { return null; } };
-  const saveConsent = (v) => { try { localStorage.setItem('tessen_cookie_consent', v); } catch (e) {} };
-  // Al rechazar o retirar el consentimiento se borran también las cookies de Google Analytics ya guardadas
-  const clearGaCookies = () => {
-    document.cookie.split(';').map(c => c.split('=')[0].trim()).filter(n => n.startsWith('_ga')).forEach(n => {
-      ['', '; domain=.tessenconsulting.com', '; domain=tessenconsulting.com'].forEach(d => {
-        document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
-      });
-    });
-  };
-  const paintState = () => {
-    const el = document.getElementById('cookieState');
-    if (!el) return;
-    const v = readConsent();
-    el.innerHTML = v === 'accepted' ? 'Estado actual: <b>analítica aceptada</b>'
-      : v === 'rejected' ? 'Estado actual: <b>analítica rechazada</b>'
-      : 'Estado actual: <b>sin elegir todavía</b>';
-  };
-  if (!readConsent()) {
-    setTimeout(() => cookieBanner.classList.add('visible'), 600);
-  }
-  document.getElementById('cookieAccept').addEventListener('click', () => {
-    saveConsent('accepted');
-    gtag('consent', 'update', { analytics_storage: 'granted' });
-    cookieBanner.classList.remove('visible');
-    paintState();
-  });
-  document.getElementById('cookieReject').addEventListener('click', () => {
-    saveConsent('rejected');
-    gtag('consent', 'update', { analytics_storage: 'denied' });
-    clearGaCookies();
-    cookieBanner.classList.remove('visible');
-    paintState();
-  });
-  const prefsBtn = document.getElementById('cookiePrefs');
-  if (prefsBtn) prefsBtn.addEventListener('click', () => cookieBanner.classList.add('visible'));
-  paintState();
-</script>
+<script src="assets/tessen/web.js"></script>
 </body>
 </html>

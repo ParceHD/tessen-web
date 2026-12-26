@@ -2,44 +2,30 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8" />
-<title>Páginas web en Barcelona desde 290 € | TESSEN</title>
+<title>Creación y renovación de páginas web en Barcelona | TESSEN</title>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<!-- Etiqueta de Google (Analytics). Modo de consentimiento: sin cookies de analítica hasta que se aceptan en el aviso. -->
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  var tessenConsent = null;
-  try { tessenConsent = localStorage.getItem('tessen_cookie_consent'); } catch (e) {}
-  gtag('consent', 'default', {
-    analytics_storage: tessenConsent === 'accepted' ? 'granted' : 'denied',
-    ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
-  });
-</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-J443FP3D2H"></script>
-<script>
-  gtag('js', new Date());
-  gtag('config', 'G-J443FP3D2H');
-</script>
-<meta name="description" content="Páginas web para autónomos y pymes en Barcelona desde 290 €. Ves un borrador antes de empezar, con precio cerrado y sin cuotas." />
-<link rel="icon" type="image/png" href="https://tessenconsulting.com/assets/tessen/logo-icon.png" />
-<link rel="apple-touch-icon" href="https://tessenconsulting.com/assets/tessen/logo-icon.png" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://api.web3forms.com; form-action 'self'; base-uri 'self'; object-src 'none'" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<!-- Analytics: assets/tessen/web.js lo carga solo con consentimiento -->
+<meta name="description" content="Creamos páginas web desde 290 € y renovamos la que ya tienes desde 400 €. Para autónomos y pymes de Barcelona, con borrador previo y sin cuotas." />
+<link rel="icon" type="image/png" href="/assets/tessen/logo-icon.png" />
+<link rel="apple-touch-icon" href="/assets/tessen/logo-icon.png" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="TESSEN" />
-<meta property="og:title" content="Páginas web en Barcelona desde 290 € | TESSEN" />
-<meta property="og:description" content="Páginas web para autónomos y pymes en Barcelona desde 290 €. Ves un borrador antes de empezar, con precio cerrado y sin cuotas." />
-<meta property="og:image" content="https://tessenconsulting.com/assets/tessen/og-image.png" />
+<meta property="og:title" content="Creación y renovación de páginas web en Barcelona | TESSEN" />
+<meta property="og:description" content="Creamos páginas web desde 290 € y renovamos la que ya tienes desde 400 €. Para autónomos y pymes de Barcelona, con borrador previo y sin cuotas." />
+<meta property="og:image" content="https://tessenconsulting.com/assets/tessen/og-tessen.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:url" content="https://tessenconsulting.com/" />
 <meta property="og:locale" content="es_ES" />
 <link rel="canonical" href="https://tessenconsulting.com/" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Páginas web en Barcelona desde 290 € | TESSEN" />
-<meta name="twitter:description" content="Páginas web para autónomos y pymes en Barcelona desde 290 €. Ves un borrador antes de empezar, con precio cerrado y sin cuotas." />
-<meta name="twitter:image" content="https://tessenconsulting.com/assets/tessen/og-image.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<meta name="twitter:title" content="Creación y renovación de páginas web en Barcelona | TESSEN" />
+<meta name="twitter:description" content="Creamos páginas web desde 290 € y renovamos la que ya tienes desde 400 €. Para autónomos y pymes de Barcelona, con borrador previo y sin cuotas." />
+<meta name="twitter:image" content="https://tessenconsulting.com/assets/tessen/og-tessen.png" />
+<link rel="preload" href="assets/tessen/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/tessen/fuentes.css" />
 
 <script type="application/ld+json">
 {
@@ -51,7 +37,7 @@
       "name": "TESSEN",
       "url": "https://tessenconsulting.com/",
       "logo": "https://tessenconsulting.com/assets/tessen/logo-icon.png",
-      "image": "https://tessenconsulting.com/assets/tessen/og-image.png",
+      "image": "https://tessenconsulting.com/assets/tessen/og-tessen.png",
       "description": "Diseño y renovación de páginas web para autónomos y pymes en Barcelona, con presupuesto cerrado y sin cuotas.",
       "email": "tessenconsulting@gmail.com",
       "address": {
@@ -75,6 +61,10 @@
           "@type": "Country",
           "name": "España"
         }
+      ],
+      "makesOffer": [
+        { "@type": "Offer", "priceCurrency": "EUR", "priceSpecification": { "@type": "PriceSpecification", "minPrice": 290, "priceCurrency": "EUR" }, "itemOffered": { "@type": "Service", "name": "Diseño de páginas web", "url": "https://tessenconsulting.com/web-tessen-paginas-web.html" } },
+        { "@type": "Offer", "priceCurrency": "EUR", "priceSpecification": { "@type": "PriceSpecification", "minPrice": 400, "priceCurrency": "EUR" }, "itemOffered": { "@type": "Service", "name": "Renovación de páginas web", "url": "https://tessenconsulting.com/renovar-pagina-web.html" } }
       ],
       "knowsLanguage": [
         "es"
@@ -233,7 +223,7 @@
     align-items: center;
     justify-content: space-between;
   }
-  .nav-links { display: flex; gap: 36px; }
+  .nav-links { display: flex; gap: 26px; }
   .nav-links a {
     font-size: 0.85rem;
     font-weight: 500;
@@ -270,14 +260,14 @@
   .btn-ghost:hover { border-color: var(--lime); color: var(--lime); }
 
   .nav-cta { display: none; }
-  @media (min-width: 860px) { .nav-cta { display: inline-flex; } }
+  @media (min-width: 1000px) { .nav-cta { display: inline-flex; } }
 
   .nav-cta-mobile { display: none; }
 
   .burger { display: flex; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; }
   .burger span { width: 22px; height: 2px; background: var(--white); display: block; }
-  @media (min-width: 860px) { .burger { display: none; } .nav-links { display: flex; } }
-  @media (max-width: 859px) {
+  @media (min-width: 1000px) { .burger { display: none; } .nav-links { display: flex; } }
+  @media (max-width: 999px) {
     .nav-links {
       position: fixed;
       top: 68px; left: 0; right: 0;
@@ -286,11 +276,12 @@
       flex-direction: column;
       gap: 0;
       max-height: 0;
-      overflow: hidden;
+      overflow: hidden; visibility: hidden;
       transition: max-height 0.35s ease;
     }
-    .nav-links.open { max-height: 400px; }
-    .nav-links a { padding: 18px 24px; border-bottom: 1px solid var(--border); width: 100%; }
+    .nav-links.open { max-height: 80vh; overflow-y: auto; visibility: visible; }
+    .nav-links a:not(.btn) { display: block; padding: 16px 24px; border-bottom: 1px solid var(--border); }
+    .nav-links a.btn { color: var(--black); opacity: 1; justify-content: center; width: 100%; }
     .nav-links .nav-cta-mobile { display: block; padding: 18px 24px; }
   }
 
@@ -528,31 +519,6 @@
   }
 
 
-  /* ---------- Apps ---------- */
-  .apps { background: var(--black-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); overflow: hidden; }
-  .apps .grid-bg { -webkit-mask-image: radial-gradient(ellipse 60% 70% at 80% 50%, #000 20%, transparent 80%); mask-image: radial-gradient(ellipse 60% 70% at 80% 50%, #000 20%, transparent 80%); }
-  .apps .wrap { position: relative; z-index: 1; }
-  .app-card {
-    display: grid; grid-template-columns: 1fr; gap: 0; overflow: hidden;
-    background: var(--card); border: 1px solid var(--border); border-radius: 26px;
-    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
-  }
-  .app-card:hover { transform: translateY(-6px); border-color: var(--lime); box-shadow: 0 24px 60px rgba(0,0,0,0.4); }
-  @media (min-width: 900px) { .app-card { grid-template-columns: 0.9fr 1.1fr; } }
-  .app-info { padding: 44px 40px; display: flex; flex-direction: column; gap: 18px; }
-  .app-head { display: flex; align-items: center; gap: 16px; }
-  .app-head img { width: 58px; height: 58px; border-radius: 16px; }
-  .app-head h3 { font-size: 1.6rem; letter-spacing: 0.12em; font-weight: 600; }
-  .app-head span { display: block; font-size: 0.82rem; color: var(--gray-light); opacity: 0.6; letter-spacing: 0.04em; }
-  .app-info > p { color: var(--gray-light); opacity: 0.78; font-size: 1rem; }
-  .app-tags { display: flex; flex-wrap: wrap; gap: 8px; }
-  .app-tags li { font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gray-light); border: 1px solid var(--border); border-radius: 999px; padding: 6px 12px; }
-  .app-info .service-cta { border-top: 1px solid var(--border); }
-  .app-card:hover .service-cta { color: var(--lime); gap: 12px; }
-  .app-shot { position: relative; min-height: 260px; background: #F7F7F4; overflow: hidden; }
-  .app-shot img { position: absolute; left: 6%; top: 10%; width: 120%; max-width: none; border-radius: 14px; box-shadow: 0 30px 70px -20px rgba(0,0,0,0.55); }
-  .apps-note { margin-top: 28px; color: var(--gray-light); opacity: 0.6; font-size: 0.92rem; }
-
   /* ---------- Contacto ---------- */
   .contact-grid {
     display: grid;
@@ -646,9 +612,9 @@
   .footer-nav { display: flex; gap: 28px; flex-wrap: wrap; justify-content: center; }
   .footer-nav a { font-size: 0.85rem; color: var(--gray-light); opacity: 0.7; }
   .footer-nav a:hover { color: var(--lime); opacity: 1; }
-  .footer-copy { font-size: 0.8rem; color: var(--gray); }
+  .footer-copy { font-size: 0.8rem; color: #a3a6a3; }
   .footer-legal { max-width: 1140px; margin: 28px auto 0; display: flex; gap: 22px; flex-wrap: wrap; justify-content: center; }
-  .footer-legal a { font-size: 0.78rem; color: var(--gray); }
+  .footer-legal a { font-size: 0.82rem; color: #a3a6a3; }
   .footer-legal a:hover { color: var(--lime); }
 
   /* ---------- Cookie banner ---------- */
@@ -698,23 +664,45 @@
   .faq a, .text-link { color: var(--lime); text-decoration: underline; text-underline-offset: 3px; }
   a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--lime); outline-offset: 4px; }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .reveal { opacity: 1; transform: none; transition: none; } }
+
+  /* ---------- Portada: los dos negocios ---------- */
+  .portada { padding: 132px 24px 90px; }
+  .portada .wrap { position: relative; }
+  .portada h1 { font-size: clamp(2.1rem, 4.8vw, 3.5rem); line-height: 1.08; max-width: 880px; letter-spacing: -0.02em; }
+  .portada h1 .lime { color: var(--lime); }
+  .portada-sub { margin: 18px 0 36px; max-width: 640px; font-size: 1.08rem; color: #c9cbce; }
+  .negocios { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  @media (min-width: 820px) { .negocios { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .negocio { display: flex; flex-direction: column; background: var(--black-alt); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+  .negocio img { width: 100%; height: auto; }
+  .negocio-texto { padding: 28px; display: flex; flex-direction: column; flex: 1; }
+  .negocio h2 { font-size: 1.5rem; font-weight: 600; }
+  .negocio h2 a:hover { color: var(--lime); }
+  .negocio-precio { color: var(--lime); font-size: 2rem; font-weight: 600; letter-spacing: -0.03em; line-height: 1.2; margin: 4px 0 12px; }
+  .negocio-texto > p:not(.negocio-precio), .negocio li { color: #d3d5d8; }
+  .negocio ul { margin: 16px 0 24px; }
+  .negocio li { border-top: 1px solid var(--border); padding: 9px 0; font-size: 0.95rem; }
+  .negocio-acciones { margin-top: auto; display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+  .portada-nota { margin-top: 20px; font-size: 0.88rem; color: #a3a6a3; }
+  button { font-family: inherit; }
 </style>
 </head>
 <body>
 
 <header>
   <nav>
-    <a href="#top" class="logo-lockup">
+    <a href="#top" class="logo-lockup" aria-label="TESSEN, inicio">
       <div class="logo-mark">
-        <img src="assets/tessen/logo-icon.png" alt="TESSEN" />
+        <img src="assets/tessen/logo-icon.png" alt="" width="42" height="42" />
       </div>
       <div class="logo-word">TESSEN</div>
     </a>
     <ul class="nav-links" id="navLinks">
+      <li><a href="web-tessen-paginas-web.html">Web nueva</a></li>
+      <li><a href="renovar-pagina-web.html">Renovar web</a></li>
       <li><a href="#about">Quiénes somos</a></li>
-      <li><a href="#metodo">Principios</a></li>
       <li><a href="#servicios">Servicios</a></li>
-      <li><a href="#apps">Apps</a></li>
+      <li><a href="#preguntas">Preguntas</a></li>
       <li><a href="#contacto">Contacto</a></li>
       <li class="nav-cta-mobile"><a href="#contacto" class="btn btn-primary">Hablemos</a></li>
     </ul>
@@ -727,15 +715,36 @@
 
 <main id="top">
 
-  <!-- HERO -->
-  <section class="hero">
+  <!-- PORTADA -->
+  <section class="portada">
     <div class="grid-bg"></div>
-    <span class="eyebrow">Diseño web en Barcelona</span>
-    <h1 class="reveal in">Páginas web para autónomos y pymes que <span class="lime">explican bien tu negocio</span>.</h1>
-    <p>Te enseñamos un borrador antes de empezar y lo ajustamos contigo. Desde 290 €, con precio cerrado, sin cuotas y con la web a tu nombre.</p>
-    <div class="hero-actions">
-      <a href="#contacto" class="btn btn-primary">Pedir presupuesto</a>
-      <a href="web-tessen-paginas-web.html" class="btn btn-ghost">Ver cómo trabajamos</a>
+    <div class="wrap">
+      <span class="eyebrow">Diseño web en Barcelona</span>
+      <h1>Creamos tu página web o <span class="lime">renovamos la que tienes</span>.</h1>
+      <p class="portada-sub">Para autónomos y pymes de Barcelona. Ves un borrador antes de empezar, con precio cerrado y sin cuotas.</p>
+      <div class="negocios">
+        <article class="negocio">
+          <a href="web-tessen-paginas-web.html" tabindex="-1" aria-hidden="true"><img src="assets/tessen/web-nueva.webp" alt="" width="952" height="470" /></a>
+          <div class="negocio-texto">
+            <h2><a href="web-tessen-paginas-web.html">Página web nueva</a></h2>
+            <p class="negocio-precio">Desde 290 €</p>
+            <p>Una web a medida para tu negocio, desde el primer borrador hasta que está publicada.</p>
+            <ul><li>Diseño a medida, sin plantillas</li><li>Adaptada al móvil</li><li>Extras y bolsas de horas, si los necesitas</li></ul>
+            <div class="negocio-acciones"><a href="?servicio=web#contacto" class="btn btn-primary">Quiero una web</a><a href="web-tessen-paginas-web.html" class="text-link">Qué incluye</a></div>
+          </div>
+        </article>
+        <article class="negocio">
+          <a href="renovar-pagina-web.html" tabindex="-1" aria-hidden="true"><img src="assets/tessen/renovacion-web.webp" alt="" width="952" height="470" /></a>
+          <div class="negocio-texto">
+            <h2><a href="renovar-pagina-web.html">Renovación de tu web</a></h2>
+            <p class="negocio-precio">Desde 400 €</p>
+            <p>Tu empresa ha evolucionado. Ponemos tu web al mismo nivel sin que pierdas tu dominio.</p>
+            <ul><li>Rediseño completo y textos ordenados</li><li>Aprovechamos lo que todavía sirve</li><li>Extras y bolsas de horas, si los necesitas</li></ul>
+            <div class="negocio-acciones"><a href="?servicio=renovar#contacto" class="btn btn-primary">Quiero renovarla</a><a href="renovar-pagina-web.html" class="text-link">Qué incluye</a></div>
+          </div>
+        </article>
+      </div>
+      <p class="portada-nota">Imágenes de ejemplo. El precio final va cerrado en tu propuesta. <a class="text-link" href="cuanto-cuesta-pagina-web-barcelona.html">Cuánto cuesta una web en Barcelona</a></p>
     </div>
   </section>
 
@@ -803,7 +812,7 @@
         <div class="method-op">=</div>
         <div class="method-result">
           <div class="logo-mark" style="width:110px;height:110px;margin:0 auto 20px;background:var(--black);border-radius:22%;padding:8%;box-sizing:border-box;">
-            <img src="assets/tessen/logo-icon.png" alt="TESSEN" />
+            <img src="assets/tessen/logo-icon.png" alt="" width="42" height="42" />
           </div>
           <h3>TESSEN</h3>
           <p>Las tres piezas, en un mismo proyecto.</p>
@@ -815,53 +824,16 @@
   <!-- SERVICIOS -->
   <section id="servicios">
     <div class="wrap">
-      <span class="eyebrow reveal">Servicios</span>
-      <h2 class="section-title reveal">¿Qué necesitas?</h2>
-      <p class="section-sub reveal">Empieza por lo que más te urge. Si no lo tienes claro, cuéntanos tu caso y te orientamos.</p>
+      <span class="eyebrow reveal">Además de tu web</span>
+      <h2 class="section-title reveal">Otros servicios</h2>
+      <p class="section-sub reveal">Se contratan aparte, cuando tu negocio los necesita.</p>
 
       <div class="services-grid reveal">
-        <a href="web-tessen-paginas-web.html" class="service-card featured">
-          <span class="service-badge">Principal</span>
-          <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="5" y="9" width="38" height="30" rx="4"/>
-            <path d="M5 17h38"/>
-            <circle cx="11" cy="13" r="1.2" fill="currentColor" stroke="none"/>
-            <circle cx="16" cy="13" r="1.2" fill="currentColor" stroke="none"/>
-          </svg>
-          <div class="service-num">01</div>
-          <h3>Página web nueva</h3>
-          <p>Una web a medida para tu negocio, con un borrador que apruebas antes de que la construyamos.</p>
-          <ul class="service-list">
-            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10l4 4 8-8"/></svg>Diseño 100% a medida, sin plantillas genéricas</li>
-            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10l4 4 8-8"/></svg>Adaptada a móvil, tableta y ordenador</li>
-            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10l4 4 8-8"/></svg>Desde 290 €, sin cuotas ni permanencia</li>
-          </ul>
-          <span class="service-cta">Ver qué incluye
-            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg>
-          </span>
-        </a>
-        <a href="renovar-pagina-web.html" class="service-card">
-          <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M40 24a16 16 0 1 1-5-11.6"/><path d="M36 5v8h-8"/>
-          </svg>
-          <div class="service-num">02</div>
-          <h3>Renovar tu web</h3>
-          <p>Si tu web se ha quedado antigua, no se ve bien en el móvil o ya no cuenta lo que haces, la rehacemos.</p>
-          <ul class="service-list">
-            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10l4 4 8-8"/></svg>Desde 400 €</li>
-            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10l4 4 8-8"/></svg>Aprovechamos lo que todavía sirve</li>
-            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10l4 4 8-8"/></svg>Conservas tu dominio</li>
-          </ul>
-          <span class="service-cta">Ver la renovación
-            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg>
-          </span>
-        </a>
         <a href="web-tessen-metodo.html" class="service-card">
           <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="21" cy="21" r="14"/>
             <path d="M31 31l11 11"/>
           </svg>
-          <div class="service-num">03</div>
           <h3>Método TESSEN</h3>
           <p>Análisis de tu web, acompañamiento y consultoría: te vemos como te ve alguien que no te conoce de nada y se topa con tu anuncio o tu web por primera vez.</p>
           <ul class="service-list">
@@ -878,7 +850,6 @@
             <rect x="14" y="6" width="20" height="14" rx="3"/>
             <path d="M24 20v6M16 34v-8M32 34v-8M16 26h16v8H16z"/>
           </svg>
-          <div class="service-num">04</div>
           <h3>Automatizaciones e IA</h3>
           <p>Tres formas de trabajar juntos: automatizaciones ya disponibles, consultoría de IA, o una automatización construida a medida para tu proceso.</p>
           <ul class="service-list">
@@ -896,47 +867,6 @@
         <p>¿No sabes por dónde empezar? Cuéntanos tu caso y te decimos qué encaja mejor.</p>
         <a href="#contacto" class="btn btn-primary">Hablar con TESSEN</a>
       </div>
-    </div>
-  </section>
-
-  <!-- APPS -->
-  <section class="apps" id="apps">
-    <div class="grid-bg"></div>
-    <div class="wrap">
-      <span class="eyebrow reveal">Apps</span>
-      <h2 class="section-title reveal">Productos propios</h2>
-      <p class="section-sub reveal">Además de trabajar para nuestros clientes, creamos nuestras propias apps.</p>
-
-      <a href="apps/fokus/index.html" class="app-card reveal">
-        <div class="app-info">
-          <div class="app-head">
-            <img src="apps/fokus/img/fokus-icon.svg" alt="" />
-            <div><h3>FOKUS</h3><span>Study Beautifully</span></div>
-          </div>
-          <p>App de estudio para Windows: agenda del día, tareas, calendario, asignaturas y un temporizador de concentración. Sin cuentas ni anuncios, y tus datos se quedan en tu ordenador.</p>
-          <ul class="app-tags"><li>Gratis</li><li>Windows</li><li>Estudio y productividad</li></ul>
-          <span class="service-cta">Descubrir y descargar FOKUS
-            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg>
-          </span>
-        </div>
-        <div class="app-shot"><img src="apps/fokus/img/inicio.webp" alt="Pantalla de inicio de FOKUS" loading="lazy" /></div>
-      </a>
-
-      <a href="apps/nexo/index.html" class="app-card reveal" style="margin-top:24px">
-        <div class="app-info">
-          <div class="app-head">
-            <img src="apps/nexo/img/nexo-icon.svg" alt="" />
-            <div><h3>NEXO</h3><span>Tu negocio, en orden</span></div>
-          </div>
-          <p>Gestión para autónomos y pymes en Windows: clientes, expedientes y documentos ordenados, con tus datos en tu ordenador. Presupuestos, facturas y horas, en camino.</p>
-          <ul class="app-tags"><li>Versión preliminar</li><li>Windows</li><li>Gestión de negocio</li></ul>
-          <span class="service-cta">Descubrir y descargar Nexo
-            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg>
-          </span>
-        </div>
-        <div class="app-shot" style="background:#f5f6f8"><img src="apps/nexo/img/inicio.webp" alt="Panel de inicio de Nexo" loading="lazy" /></div>
-      </a>
-      <p class="apps-note reveal">¿Quieres una app así para tu negocio? <a href="#contacto" style="color:var(--lime)">Cuéntanos tu idea</a>.</p>
     </div>
   </section>
 
@@ -975,15 +905,15 @@
       <form class="contact-form reveal in" id="contactForm">
         <div class="form-row">
           <label for="cf-nombre">Nombre</label>
-          <input id="cf-nombre" name="nombre" type="text" autocomplete="name" required />
+          <input id="cf-nombre" name="nombre" type="text" maxlength="100" autocomplete="name" required />
         </div>
         <div class="form-row">
           <label for="cf-email">Email</label>
-          <input id="cf-email" name="email" type="email" autocomplete="email" required />
+          <input id="cf-email" name="email" type="email" maxlength="150" autocomplete="email" required />
         </div>
         <div class="form-row">
           <label for="cf-telefono">Teléfono (opcional)</label>
-          <input id="cf-telefono" name="telefono" type="tel" autocomplete="tel" />
+          <input id="cf-telefono" name="telefono" type="tel" maxlength="30" autocomplete="tel" />
         </div>
         <div class="form-row">
           <label for="cf-servicio">Qué necesitas</label>
@@ -997,7 +927,7 @@
         </div>
         <div class="form-row">
           <label for="cf-mensaje">Cuéntanos tu negocio</label>
-          <textarea id="cf-mensaje" name="mensaje" rows="4" required placeholder="A qué te dedicas, qué te gustaría conseguir y, si tienes web, su dirección"></textarea>
+          <textarea id="cf-mensaje" name="mensaje" rows="4" maxlength="3000" required placeholder="A qué te dedicas, qué te gustaría conseguir y, si tienes web, su dirección"></textarea>
         </div>
         <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none" />
         <button type="submit" class="btn btn-primary">Enviar</button>
@@ -1013,15 +943,15 @@
   <div class="footer-inner">
     <div class="logo-lockup">
       <div class="logo-mark" style="width:32px;height:32px;">
-        <img src="assets/tessen/logo-icon.png" alt="TESSEN" />
+        <img src="assets/tessen/logo-icon.png" alt="" width="42" height="42" />
       </div>
       <div class="logo-word">TESSEN</div>
     </div>
     <ul class="footer-nav">
-      <li><a href="#about">Quiénes somos</a></li>
-      <li><a href="#metodo">Principios</a></li>
-      <li><a href="#servicios">Servicios</a></li>
-      <li><a href="#apps">Apps</a></li>
+      <li><a href="web-tessen-paginas-web.html">Web nueva</a></li>
+      <li><a href="renovar-pagina-web.html">Renovar web</a></li>
+      <li><a href="cuanto-cuesta-pagina-web-barcelona.html">Precios en Barcelona</a></li>
+      <li><a href="#servicios">Otros servicios</a></li>
       <li><a href="#contacto">Contacto</a></li>
     </ul>
     <div class="footer-copy">© 2026 TESSEN</div>
@@ -1043,37 +973,7 @@
   </div>
 </div>
 
-<script>
-  const burger = document.getElementById('burger');
-  const navLinks = document.getElementById('navLinks');
-  burger.addEventListener('click', () => burger.setAttribute('aria-expanded', navLinks.classList.toggle('open')));
-  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { navLinks.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); }));
-
-  const cookieBanner = document.getElementById('cookieBanner');
-  if (!localStorage.getItem('tessen_cookie_consent')) {
-    setTimeout(() => cookieBanner.classList.add('visible'), 600);
-  }
-  document.getElementById('cookieAccept').addEventListener('click', () => {
-    localStorage.setItem('tessen_cookie_consent', 'accepted');
-    gtag('consent', 'update', { analytics_storage: 'granted' });
-    cookieBanner.classList.remove('visible');
-  });
-  document.getElementById('cookieReject').addEventListener('click', () => {
-    localStorage.setItem('tessen_cookie_consent', 'rejected');
-    gtag('consent', 'update', { analytics_storage: 'denied' });
-    document.cookie.split(';').map(c => c.split('=')[0].trim()).filter(n => n.startsWith('_ga')).forEach(n => {
-      ['', '; domain=.tessenconsulting.com', '; domain=tessenconsulting.com'].forEach(d => { document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d; });
-    });
-    cookieBanner.classList.remove('visible');
-  });
-
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) entry.target.classList.add('in');
-    });
-  }, { threshold: 0.15 });
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-</script>
+<script src="assets/tessen/web.js"></script>
 <script src="assets/tessen/contacto.js"></script>
 </body>
 </html>
