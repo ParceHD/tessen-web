@@ -7,13 +7,13 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://api.web3forms.com; form-action 'self'; base-uri 'self'; object-src 'none'" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <!-- Analytics: assets/tessen/web.js lo carga solo con consentimiento -->
-<meta name="description" content="Creamos páginas web desde 290 € y renovamos la que ya tienes desde 400 €. Para autónomos y pymes de Barcelona, con borrador previo y sin cuotas." />
+<meta name="description" content="Creamos páginas web desde 290 € + IVA y renovamos la tuya desde 300 € + IVA. Para autónomos y pymes de Barcelona, con borrador previo y sin cuotas." />
 <link rel="icon" type="image/png" href="/assets/tessen/logo-icon.png" />
 <link rel="apple-touch-icon" href="/assets/tessen/logo-icon.png" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="TESSEN" />
 <meta property="og:title" content="Creación y renovación de páginas web en Barcelona | TESSEN" />
-<meta property="og:description" content="Creamos páginas web desde 290 € y renovamos la que ya tienes desde 400 €. Para autónomos y pymes de Barcelona, con borrador previo y sin cuotas." />
+<meta property="og:description" content="Creamos páginas web desde 290 € + IVA y renovamos la tuya desde 300 € + IVA. Para autónomos y pymes de Barcelona, con borrador previo y sin cuotas." />
 <meta property="og:image" content="https://tessenconsulting.com/assets/tessen/og-tessen.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -22,7 +22,7 @@
 <link rel="canonical" href="https://tessenconsulting.com/" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Creación y renovación de páginas web en Barcelona | TESSEN" />
-<meta name="twitter:description" content="Creamos páginas web desde 290 € y renovamos la que ya tienes desde 400 €. Para autónomos y pymes de Barcelona, con borrador previo y sin cuotas." />
+<meta name="twitter:description" content="Creamos páginas web desde 290 € + IVA y renovamos la tuya desde 300 € + IVA. Para autónomos y pymes de Barcelona, con borrador previo y sin cuotas." />
 <meta name="twitter:image" content="https://tessenconsulting.com/assets/tessen/og-tessen.png" />
 <link rel="preload" href="assets/tessen/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/tessen/fuentes.css" />
@@ -63,8 +63,8 @@
         }
       ],
       "makesOffer": [
-        { "@type": "Offer", "priceCurrency": "EUR", "priceSpecification": { "@type": "PriceSpecification", "minPrice": 290, "priceCurrency": "EUR" }, "itemOffered": { "@type": "Service", "name": "Diseño de páginas web", "url": "https://tessenconsulting.com/web-tessen-paginas-web.html" } },
-        { "@type": "Offer", "priceCurrency": "EUR", "priceSpecification": { "@type": "PriceSpecification", "minPrice": 400, "priceCurrency": "EUR" }, "itemOffered": { "@type": "Service", "name": "Renovación de páginas web", "url": "https://tessenconsulting.com/renovar-pagina-web.html" } }
+        { "@type": "Offer", "priceCurrency": "EUR", "priceSpecification": { "@type": "PriceSpecification", "minPrice": 290, "priceCurrency": "EUR", "valueAddedTaxIncluded": false }, "itemOffered": { "@type": "Service", "name": "Diseño de páginas web", "url": "https://tessenconsulting.com/web-tessen-paginas-web.html" } },
+        { "@type": "Offer", "priceCurrency": "EUR", "priceSpecification": { "@type": "PriceSpecification", "minPrice": 300, "priceCurrency": "EUR", "valueAddedTaxIncluded": false }, "itemOffered": { "@type": "Service", "name": "Renovación de páginas web", "url": "https://tessenconsulting.com/renovar-pagina-web.html" } }
       ],
       "knowsLanguage": [
         "es"
@@ -685,6 +685,11 @@
   .negocio-acciones { margin-top: auto; display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
   .portada-nota { margin-top: 20px; font-size: 0.88rem; color: #a3a6a3; }
   button { font-family: inherit; }
+  .mas-iva { font-size: 0.55em; font-weight: 500; letter-spacing: 0; white-space: nowrap; }
+  .con-iva { font-size: 0.95rem; line-height: 1.5; margin: 2px 0 10px; }
+  .price .mas-iva { color: inherit; opacity: 1; font-size: 0.6em; }
+  .negocio-precio { margin-bottom: 0; }
+  .negocio-texto > p.con-iva { margin: 0 0 12px; }
 </style>
 </head>
 <body>
@@ -727,7 +732,8 @@
           <a href="web-tessen-paginas-web.html" tabindex="-1" aria-hidden="true"><img src="assets/tessen/web-nueva.webp" alt="" width="952" height="470" /></a>
           <div class="negocio-texto">
             <h2><a href="web-tessen-paginas-web.html">Página web nueva</a></h2>
-            <p class="negocio-precio">Desde 290 €</p>
+            <p class="negocio-precio">Desde 290 € <span class="mas-iva">+ IVA</span></p>
+            <p class="con-iva">350,90 € con IVA incluido</p>
             <p>Una web a medida para tu negocio, desde el primer borrador hasta que está publicada.</p>
             <ul><li>Diseño a medida, sin plantillas</li><li>Adaptada al móvil</li><li>Extras y bolsas de horas, si los necesitas</li></ul>
             <div class="negocio-acciones"><a href="?servicio=web#contacto" class="btn btn-primary">Quiero una web</a><a href="web-tessen-paginas-web.html" class="text-link">Qué incluye</a></div>
@@ -737,7 +743,8 @@
           <a href="renovar-pagina-web.html" tabindex="-1" aria-hidden="true"><img src="assets/tessen/renovacion-web.webp" alt="" width="952" height="470" /></a>
           <div class="negocio-texto">
             <h2><a href="renovar-pagina-web.html">Renovación de tu web</a></h2>
-            <p class="negocio-precio">Desde 400 €</p>
+            <p class="negocio-precio">Desde 300 € <span class="mas-iva">+ IVA</span></p>
+            <p class="con-iva">363 € con IVA incluido. Con bolsa de horas, unos 400 € en total</p>
             <p>Tu empresa ha evolucionado. Ponemos tu web al mismo nivel sin que pierdas tu dominio.</p>
             <ul><li>Rediseño completo y textos ordenados</li><li>Aprovechamos lo que todavía sirve</li><li>Extras y bolsas de horas, si los necesitas</li></ul>
             <div class="negocio-acciones"><a href="?servicio=renovar#contacto" class="btn btn-primary">Quiero renovarla</a><a href="renovar-pagina-web.html" class="text-link">Qué incluye</a></div>
@@ -876,8 +883,9 @@
       <span class="eyebrow">Preguntas frecuentes</span>
       <h2 class="section-title">Antes de escribirnos</h2>
       <div class="faq reveal in">
-        <details open><summary>¿Cuánto cuesta una página web con TESSEN?</summary><p>Una landing page cuesta <strong>desde 290 €</strong> y renovar una web que ya tienes, <strong>desde 400 €</strong>. Si necesitas extras, como más páginas, textos o fotos, los sumamos al presupuesto y te damos el precio cerrado antes de empezar. <a href="cuanto-cuesta-pagina-web-barcelona.html">Qué hace subir o bajar el precio</a>.</p></details>
+        <details open><summary>¿Cuánto cuesta una página web con TESSEN?</summary><p>Una landing page cuesta <strong>desde 290 € + IVA</strong> (350,90 € en total) y renovar una web que ya tienes, <strong>desde 300 € + IVA</strong> (363 € en total). Si necesitas extras, como más páginas, textos o fotos, los sumamos al presupuesto y te damos el precio cerrado antes de empezar. <a href="cuanto-cuesta-pagina-web-barcelona.html">Qué hace subir o bajar el precio</a>.</p></details>
         <details><summary>¿Hay cuotas o permanencia?</summary><p>No. Pagas el proyecto y la web es tuya. Para cambios futuros puedes contratar una bolsa de horas: te decimos cuántas horas son y cuánto cuestan, y solo lo hacemos si te parece bien. El dominio y otros servicios externos que contrates se pagan aparte, a su proveedor.</p></details>
+        <details><summary>¿Los precios llevan IVA?</summary><p>Los precios se muestran sin IVA y al lado tienes el total con el 21 % incluido. Una landing page de 290 € son 350,90 € con IVA, y una renovación de 300 €, 363 €. En tu presupuesto verás el precio, el IVA y el total por separado, antes de decidir.</p></details>
         <details><summary>¿Cómo se paga?</summary><p>La mitad al empezar y la otra mitad a la entrega. Desde la entrega tienes 15 días para revisar la web y pedirnos que corrijamos cualquier error de lo contratado.</p></details>
         <details><summary>¿Cuánto tarda?</summary><p>El plazo va en tu propuesta y empieza a contar con el pago inicial y todos tus materiales: textos, imágenes, logotipo y accesos. Si falta algo, te lo decimos y ajustamos la fecha.</p></details>
         <details><summary>¿Y si no tengo textos ni fotos?</summary><p>Dínoslo en la primera llamada. Vemos cómo resolverlo y lo incluimos en la propuesta, para que el precio sea el definitivo.</p></details>

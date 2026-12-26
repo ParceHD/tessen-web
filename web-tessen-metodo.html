@@ -7,13 +7,13 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://api.web3forms.com; form-action 'self'; base-uri 'self'; object-src 'none'" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <!-- Analytics: assets/tessen/web.js lo carga solo con consentimiento -->
-<meta name="description" content="Auditoría de tu web o tu anuncio con los ojos de un cliente que no te conoce: dónde duda, dónde se va y qué cambiar primero. Desde 600 €." />
+<meta name="description" content="Auditoría de tu web o tu anuncio con los ojos de un cliente que no te conoce: dónde duda, dónde se va y qué cambiar primero. Desde 600 € + IVA." />
 <link rel="icon" type="image/png" href="/assets/tessen/logo-icon.png" />
 <link rel="apple-touch-icon" href="/assets/tessen/logo-icon.png" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="TESSEN" />
 <meta property="og:title" content="Auditoría web para negocios: Método TESSEN | Barcelona" />
-<meta property="og:description" content="Auditoría de tu web o tu anuncio con los ojos de un cliente que no te conoce: dónde duda, dónde se va y qué cambiar primero. Desde 600 €." />
+<meta property="og:description" content="Auditoría de tu web o tu anuncio con los ojos de un cliente que no te conoce: dónde duda, dónde se va y qué cambiar primero. Desde 600 € + IVA." />
 <meta property="og:image" content="https://tessenconsulting.com/assets/tessen/og-tessen.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -22,7 +22,7 @@
 <link rel="canonical" href="https://tessenconsulting.com/web-tessen-metodo.html" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Auditoría web para negocios: Método TESSEN | Barcelona" />
-<meta name="twitter:description" content="Auditoría de tu web o tu anuncio con los ojos de un cliente que no te conoce: dónde duda, dónde se va y qué cambiar primero. Desde 600 €." />
+<meta name="twitter:description" content="Auditoría de tu web o tu anuncio con los ojos de un cliente que no te conoce: dónde duda, dónde se va y qué cambiar primero. Desde 600 € + IVA." />
 <meta name="twitter:image" content="https://tessenconsulting.com/assets/tessen/og-tessen.png" />
 <link rel="preload" href="assets/tessen/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/tessen/fuentes.css" />
@@ -70,7 +70,7 @@
       "@type": "Service",
       "name": "Auditoría web",
       "serviceType": "Auditoría web",
-      "description": "Auditoría de tu web o tu anuncio con los ojos de un cliente que no te conoce: dónde duda, dónde se va y qué cambiar primero. Desde 600 €.",
+      "description": "Auditoría de tu web o tu anuncio con los ojos de un cliente que no te conoce: dónde duda, dónde se va y qué cambiar primero. Desde 600 € + IVA.",
       "url": "https://tessenconsulting.com/web-tessen-metodo.html",
       "provider": {
         "@id": "https://tessenconsulting.com/#tessen"
@@ -407,6 +407,11 @@
   a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--lime); outline-offset: 4px; }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .reveal { opacity: 1; transform: none; transition: none; } }
   button { font-family: inherit; }
+  .mas-iva { font-size: 0.55em; font-weight: 500; letter-spacing: 0; white-space: nowrap; }
+  .con-iva { font-size: 0.95rem; line-height: 1.5; margin: 2px 0 10px; }
+  .price .mas-iva { color: inherit; opacity: 1; font-size: 0.6em; }
+  .price-single .price { margin-bottom: 4px; font-size: clamp(2rem, 8vw, 2.6rem); }
+  .con-iva { margin-bottom: 28px; }
 </style>
 </head>
 <body>
@@ -636,7 +641,8 @@
       <span class="eyebrow reveal" style="justify-content:center; display:flex;">Precio</span>
       <div class="price-single reveal">
         <h3>Método TESSEN</h3>
-        <div class="price">Desde 600€</div>
+        <div class="price">Desde 600 € <span class="mas-iva">+ IVA</span></div>
+        <p class="con-iva">726 € con IVA incluido</p>
         <ul class="price-list">
           <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10l4 4 8-8"/></svg>Auditoría de tu web/anuncio actual</li>
           <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10l4 4 8-8"/></svg>Informe de puntos débiles y oportunidades</li>
