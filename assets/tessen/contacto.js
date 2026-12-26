@@ -2,7 +2,7 @@
 const CONTACTO = {
   // Clave de https://web3forms.com (gratis: la envían a tu correo). Con ella, el mensaje llega directo.
   // Vacía: se abre la aplicación de correo del visitante con el mensaje ya redactado.
-  web3forms: '',
+  web3forms: 'd0300784-3346-41b3-9463-9683ea32f1b2',
   // Con prefijo y sin espacios, por ejemplo '34600000000'. Vacío: el botón de WhatsApp no se muestra.
   whatsapp: '',
   email: 'tessenconsulting@gmail.com'
