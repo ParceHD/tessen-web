@@ -13,9 +13,10 @@
     ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
   });
 </script>
-<script async src="https://www.googletagmanager.com/gtm.js?id=G-J443FP3D2H"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J443FP3D2H"></script>
 <script>
   gtag('js', new Date());
+  gtag('config', 'G-J443FP3D2H');
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Política de privacidad — TESSEN</title>
@@ -212,7 +213,7 @@
       <li class="nav-cta-mobile"><a href="index.html#contacto" class="btn btn-primary">Hablemos</a></li>
     </ul>
     <a href="index.html#contacto" class="btn btn-primary nav-cta">Hablemos</a>
-    <button class="burger" id="burger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
   </nav>
 </header>
 
@@ -221,7 +222,7 @@
     <a href="index.html" class="back-link"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l-6 6 6 6"/></svg>Volver al inicio</a>
     <span class="eyebrow" style="display:flex">Legal</span>
     <h1>Política de privacidad</h1>
-    <p class="updated">Última actualización: 11 de noviembre de 2026</p>
+    <p class="updated">Última actualización: 26 de diciembre de 2026</p>
 
     <p>En TESSEN tratamos tus datos con respeto y solo para lo que necesitamos. Aquí te explicamos, de forma clara, qué datos usamos, para qué y qué derechos tienes, conforme al Reglamento (UE) 2016/679 (RGPD) y la Ley Orgánica 3/2018 (LOPDGDD).</p>
 
@@ -233,7 +234,7 @@
     </dl>
 
     <h2><span class="num">02</span>Qué datos tratamos y para qué</h2>
-    <p><b>Cuando nos escribes.</b> El formulario de contacto de la web no envía ni guarda nada en ningún servidor: abre tu Gmail con el mensaje ya redactado y eres tú quien lo envía. Tanto si usas el formulario como si escribes directamente a nuestro email, tratamos tu nombre, tu email y lo que nos cuentes para responderte y, si lo pides, preparar un presupuesto.</p>
+    <p><b>Cuando nos escribes.</b> El formulario de contacto nos hace llegar tu mensaje por email a través de <b>Web3Forms</b>. Si ese envío no está disponible, abre tu aplicación de correo con el mensaje ya redactado para que lo envíes tú. Tanto si usas el formulario como si nos escribes directamente, tratamos tu nombre, tu email, tu teléfono si nos lo das y lo que nos cuentes para responderte y, si lo pides, preparar un presupuesto.</p>
     <ul>
       <li>Base legal: tu consentimiento al escribirnos y la aplicación de medidas precontractuales a petición tuya.</li>
       <li>Conservación: el tiempo necesario para atender tu consulta y, como máximo, un año desde el último contacto si no llegas a contratar.</li>
@@ -253,6 +254,7 @@
     <p>No vendemos ni cedemos tus datos a terceros. Para que la web y los servicios funcionen trabajamos con estos proveedores, que acceden a los datos solo en la medida necesaria:</p>
     <ul>
       <li><b>Google</b> (Gmail, Google Analytics y Google Fonts, la tipografía de la web).</li>
+      <li><b>Web3Forms</b> (envío a nuestro correo de los mensajes del formulario).</li>
       <li><b>Stripe</b> (pagos online).</li>
       <li><b>GitHub</b> (alojamiento de la web; como cualquier servidor, registra datos técnicos de las visitas, como la dirección IP).</li>
     </ul>
@@ -287,7 +289,7 @@
       <li><a href="index.html#apps">Apps</a></li>
       <li><a href="index.html#contacto">Contacto</a></li>
     </ul>
-    <div class="footer-copy">© 2026 TESSEN — AI &amp; Automation Consulting</div>
+    <div class="footer-copy">© 2026 TESSEN</div>
   </div>
   <div class="footer-legal">
     <a href="aviso-legal.html">Aviso legal</a>
@@ -309,8 +311,8 @@
 <script>
   const burger = document.getElementById('burger');
   const navLinks = document.getElementById('navLinks');
-  burger.addEventListener('click', () => navLinks.classList.toggle('open'));
-  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+  burger.addEventListener('click', () => burger.setAttribute('aria-expanded', navLinks.classList.toggle('open')));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { navLinks.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); }));
 
   const cookieBanner = document.getElementById('cookieBanner');
   const readConsent = () => { try { return localStorage.getItem('tessen_cookie_consent'); } catch (e) { return null; } };

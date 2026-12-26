@@ -13,9 +13,10 @@
     ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
   });
 </script>
-<script async src="https://www.googletagmanager.com/gtm.js?id=G-J443FP3D2H"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J443FP3D2H"></script>
 <script>
   gtag('js', new Date());
+  gtag('config', 'G-J443FP3D2H');
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Aviso legal — TESSEN</title>
@@ -212,7 +213,7 @@
       <li class="nav-cta-mobile"><a href="index.html#contacto" class="btn btn-primary">Hablemos</a></li>
     </ul>
     <a href="index.html#contacto" class="btn btn-primary nav-cta">Hablemos</a>
-    <button class="burger" id="burger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
   </nav>
 </header>
 
@@ -221,7 +222,7 @@
     <a href="index.html" class="back-link"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l-6 6 6 6"/></svg>Volver al inicio</a>
     <span class="eyebrow" style="display:flex">Legal</span>
     <h1>Aviso legal</h1>
-    <p class="updated">Última actualización: 11 de noviembre de 2026</p>
+    <p class="updated">Última actualización: 26 de diciembre de 2026</p>
 
     <h2><span class="num">01</span>Datos identificativos</h2>
     <p>En cumplimiento del artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa de los datos del responsable de este sitio web:</p>
@@ -233,13 +234,13 @@
     </dl>
 
     <h2><span class="num">02</span>Objeto</h2>
-    <p>Este sitio web presenta los servicios de TESSEN: creación de páginas web para negocios, automatizaciones, consultoría de inteligencia artificial, el Método TESSEN y las aplicaciones propias de TESSEN (como FOKUS). Desde él se puede contactar con TESSEN y contratar algunos servicios mediante pago online.</p>
+    <p>Este sitio web presenta los servicios de TESSEN: creación de páginas web para negocios, automatizaciones, consultoría de inteligencia artificial, el Método TESSEN y las aplicaciones propias de TESSEN (como FOKUS). Desde él se puede contactar con TESSEN y solicitar presupuesto.</p>
 
     <h2><span class="num">03</span>Condiciones de uso</h2>
     <p>El acceso a la web es libre y gratuito, y su uso atribuye la condición de usuario. El usuario se compromete a utilizar la web y sus contenidos de forma lícita, de acuerdo con la ley, la buena fe y este aviso legal, y a no emplearlos para actividades ilícitas o que puedan dañar a TESSEN o a terceros.</p>
 
     <h2><span class="num">04</span>Contratación y pagos</h2>
-    <p>Los pagos de los servicios que se contratan online (por ejemplo, la web Básica, la web Premium, el servicio de Revisión y mejora o el Método TESSEN) se realizan a través de <b>Stripe</b>, en su propia página de pago segura. TESSEN no recibe ni almacena los datos de tu tarjeta. Las suscripciones mensuales se renuevan automáticamente cada mes hasta que se cancelan; para darte de baja basta con escribir a <a href="mailto:tessenconsulting@gmail.com">tessenconsulting@gmail.com</a>. El alcance concreto de cada servicio se detalla en su página y, cuando corresponde, en la propuesta o contrato entregado al cliente.</p>
+    <p>Los servicios se contratan con una propuesta previa, que recoge el alcance, el precio y el plazo. Con carácter general se abona el 50 % al empezar y el 50 % a la entrega. Los pagos con tarjeta se realizan a través de <b>Stripe</b>, en su propia página de pago segura: TESSEN no recibe ni almacena los datos de tu tarjeta. Quien tenga contratada una suscripción mensual anterior puede darse de baja escribiendo a <a href="mailto:tessenconsulting@gmail.com">tessenconsulting@gmail.com</a>. El alcance concreto de cada servicio es el de la propuesta o el contrato entregado al cliente.</p>
 
     <h2><span class="num">05</span>Propiedad intelectual e industrial</h2>
     <p>Todos los contenidos de esta web (textos, diseño, logotipos, marca TESSEN, imágenes, código y aplicaciones) son propiedad de TESSEN o se usan con licencia o autorización de sus titulares. Queda prohibida su reproducción, distribución, comunicación pública o transformación, total o parcial, sin autorización expresa, salvo para uso personal y privado.</p>
@@ -272,7 +273,7 @@
       <li><a href="index.html#apps">Apps</a></li>
       <li><a href="index.html#contacto">Contacto</a></li>
     </ul>
-    <div class="footer-copy">© 2026 TESSEN — AI &amp; Automation Consulting</div>
+    <div class="footer-copy">© 2026 TESSEN</div>
   </div>
   <div class="footer-legal">
     <a href="aviso-legal.html">Aviso legal</a>
@@ -294,8 +295,8 @@
 <script>
   const burger = document.getElementById('burger');
   const navLinks = document.getElementById('navLinks');
-  burger.addEventListener('click', () => navLinks.classList.toggle('open'));
-  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+  burger.addEventListener('click', () => burger.setAttribute('aria-expanded', navLinks.classList.toggle('open')));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { navLinks.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); }));
 
   const cookieBanner = document.getElementById('cookieBanner');
   const readConsent = () => { try { return localStorage.getItem('tessen_cookie_consent'); } catch (e) { return null; } };
