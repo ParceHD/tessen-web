@@ -1,10 +1,8 @@
-// Contacto de TESSEN. Es el único archivo que hay que tocar para conectar el formulario y WhatsApp.
+// Contacto de TESSEN. Es el único archivo que hay que tocar para conectar el formulario.
 const CONTACTO = {
   // Clave de https://web3forms.com (gratis: la envían a tu correo). Con ella, el mensaje llega directo.
   // Vacía: se abre la aplicación de correo del visitante con el mensaje ya redactado.
   web3forms: 'd0300784-3346-41b3-9463-9683ea32f1b2',
-  // Con prefijo y sin espacios, por ejemplo '34600000000'. Vacío: el botón de WhatsApp no se muestra.
-  whatsapp: '',
   email: 'tessenconsulting@gmail.com'
 };
 
@@ -16,6 +14,7 @@ const CONTACTO = {
   const atras = document.getElementById('pasoAtras');
   const siguiente = document.getElementById('pasoSiguiente');
   const opciones = [...form.querySelectorAll('[data-servicio]')];
+  const wa = document.getElementById('waForm');
   const medir = (nombre, datos) => { if (typeof gtag === 'function') gtag('event', nombre, datos); };
   const v = (n) => form[n].value.trim();
   let paso = 0, cambiado = 0, elegida = null, enviando = false;
@@ -23,6 +22,8 @@ const CONTACTO = {
   const elegir = (o) => {
     elegida = o;
     opciones.forEach(x => x.setAttribute('aria-pressed', String(x === o)));
+    // El chat de WhatsApp se abre con lo que ya ha elegido.
+    if (o && o.dataset.servicio !== 'otro') wa.href = `${wa.href.split('?')[0]}?text=${encodeURIComponent(`Hola, os escribo desde la web de TESSEN. Me interesa: ${o.textContent.toLowerCase().replace(' ia', ' IA')}.`)}`;
   };
   const pedido = new URLSearchParams(location.search).get('servicio');
   elegir(opciones.find(o => o.dataset.servicio === pedido) || null);
@@ -68,14 +69,6 @@ const CONTACTO = {
   }));
   atras.addEventListener('click', () => { if (!enviando) ir(paso - 1); });
 
-  if (CONTACTO.whatsapp) {
-    document.querySelectorAll('[data-whatsapp]').forEach(p => {
-      const a = p.querySelector('a');
-      a.href = `https://wa.me/${CONTACTO.whatsapp}?text=${encodeURIComponent('Hola, os escribo desde la web. Me dedico a ')}`;
-      a.addEventListener('click', () => medir('contacto_whatsapp', {}));
-      p.hidden = false;
-    });
-  }
   document.querySelectorAll('a[href^="mailto:"]').forEach(a => a.addEventListener('click', () => medir('contacto_email', {})));
 
   form.addEventListener('submit', async (e) => {

@@ -44,20 +44,34 @@ function gtag() { dataLayer.push(arguments); }
   const pintar = () => {
     if (estado) estado.textContent = 'Estado actual: ' + ({ accepted: 'analítica aceptada', rejected: 'analítica rechazada' }[leer()] || 'sin elegir todavía');
   };
+  // El botón de WhatsApp sube mientras el aviso de cookies está abierto, para que se vean los dos.
+  const colocar = () => document.documentElement.style.setProperty('--alto-aviso', (aviso.classList.contains('visible') ? aviso.offsetHeight : 0) + 'px');
+  const mostrarAviso = () => { aviso.classList.add('visible'); colocar(); };
+  addEventListener('resize', colocar);
   const elegir = (v) => {
     guardar(v);
     if (v === 'accepted') analitica(); else sinAnalitica();
     aviso.classList.remove('visible');
+    colocar();
     pintar();
   };
   document.getElementById('cookieAccept').addEventListener('click', () => elegir('accepted'));
   document.getElementById('cookieReject').addEventListener('click', () => elegir('rejected'));
-  document.querySelectorAll('#cookiePrefs').forEach(b => b.addEventListener('click', () => aviso.classList.add('visible')));
-  if (!leer()) setTimeout(() => aviso.classList.add('visible'), 600);
+  document.querySelectorAll('#cookiePrefs').forEach(b => b.addEventListener('click', mostrarAviso));
+  if (!leer()) setTimeout(mostrarAviso, 600);
   pintar();
+
+  document.querySelectorAll('a[href^="https://wa.me/"]').forEach(a => a.addEventListener('click', () => {
+    if (leer() === 'accepted') gtag('event', 'contacto_whatsapp', {});
+  }));
 
   const bloques = document.querySelectorAll('.reveal');
   if (!('IntersectionObserver' in window)) { bloques.forEach(el => el.classList.add('in')); return; }
   const obs = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); obs.unobserve(e.target); } }), { threshold: 0.08 });
   bloques.forEach(el => obs.observe(el));
+
+  // Dentro del formulario ya hay un botón de WhatsApp: mientras se ve, el fijo se aparta para no tapar «Siguiente».
+  const fijo = document.querySelector('.wa-flotante');
+  const enForm = document.getElementById('waForm');
+  if (fijo && enForm) new IntersectionObserver(([e]) => fijo.classList.toggle('oculto', e.isIntersecting), { threshold: 0.9 }).observe(enForm);
 })();
